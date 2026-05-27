@@ -5,3 +5,4 @@ dist/
 todo-app/server/data/todos.json
 .DS_Store
 .vscode/
+.gemini/
