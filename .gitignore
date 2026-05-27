@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+todo-app/server/data/todos.json
+.DS_Store
+.vscode/
